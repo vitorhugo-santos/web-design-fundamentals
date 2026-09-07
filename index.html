@@ -2,193 +2,107 @@
 <html lang="pt-BR">
 
 <head>
+    <!--Define codificação de caracteres-->
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu Blog - Primeiro Post</title>
+    <!--Define o titulo exibido na aba do navegador-->
+    <title>Primeiro Site</title>
+    <!--Conecta o arquivo CSS externo ao HTML-->
+    <link rel="stylesheet" href="style.css">
 
-    <style>
-        body {
-            margin: 0;
-            padding: 25px;
-            font-family: Arial, Helvetica, sans-serif;
-            color: #111;
-            background-color: white;
-        }
-
-        /* Título principal */
-        h1 {
-            text-align: center;
-            font-size: 30px;
-            margin-top: 0;
-            margin-bottom: 20px;
-        }
-
-        /* Subtítulo */
-        h2 {
-            font-size: 22px;
-            margin-top: 20px;
-            margin-bottom: 25px;
-        }
-
-        /* Seção à direita */
-        h3.direita {
-            text-align: right;
-            font-size: 16px;
-            margin-top: 0;
-            margin-bottom: 25px;
-        }
-
-        /* Hierarquia dos títulos */
-        h4 {
-            font-size: 14px;
-            margin-bottom: 15px;
-        }
-
-        h5 {
-            font-size: 12px;
-            margin-bottom: 20px;
-        }
-
-        h6 {
-            font-size: 10px;
-            margin-bottom: 20px;
-        }
-
-        /* Links */
-        .links {
-            margin-bottom: 0;
-        }
-
-        .links a {
-            color: blue;
-            text-decoration: underline;
-        }
-
-        /* Título do post */
-        .titulo-post {
-            font-size: 20px;
-            margin-top: 0;
-            margin-bottom: 22px;
-        }
-
-        /* Parágrafos */
-        p {
-            font-size: 14px;
-            margin-top: 0;
-            margin-bottom: 18px;
-        }
-
-        /* Texto estilizado em azul */
-        .texto-estilizado {
-            color: blue;
-        }
-
-        /* Texto centralizado */
-        .centralizado {
-            text-align: center;
-        }
-
-        /* Texto justificado */
-        .justificado {
-            text-align: justify;
-        }
-
-        /* Conteúdo relacionado */
-        .relacionado {
-            font-size: 16px;
-            margin-top: 10px;
-            margin-bottom: 20px;
-        }
-
-        /* Rodapé */
-        footer {
-            text-align: center;
-            margin-top: 28px;
-            color: #777;
-            font-size: 14px;
-        }
-
-        footer .fonte {
-            margin-top: 25px;
-            font-size: 20px;
-            color: #1d3c80;
-        }
-
-        footer .fonte strong {
-            color: #1d3c80;
-        }
-    </style>
 </head>
 
 <body>
+    <!--Cabeçalho principal da página-->
+    <header>
+        <h1 align="center">Titulo principal (H1) - centralizado</h1>
+        <h2 align="left">Subtitulo (H2) - alinhado à esquerda</h2>
+        <h3 align="right">Seção (H3) - alinhado à direita</h3>
+        <h4>Subseção (H4)</h4>
+        <h5>Detalhe (H5)</h5>
+        <h6>Nota (H6)</h6>
+    </header>
 
-    <!-- Título principal -->
-    <h1>Título principal (H1) – centralizado</h1>
+    <!--Área destinada aos links e navegações da página-->
+    <nav>
+        <p>
+            <a href="#posts">Posts</a> |
+            <a href="#lateral">Lateral</a> |
+            <a href="#rodapé">Rodapé</a>
+        </p>
+    </nav>
 
-    <!-- Subtítulo -->
-    <h2>Subtítulo (H2) – alinhado à esquerda</h2>
+    <!--Área destinada para uma seção principal da página-->
+    <section id="posts">
+        <article class="post"> <!--Primeiro artigo da página-->
 
-    <!-- Seção alinhada à direita -->
-    <h3 class="direita">Seção (H3) – alinhado à direita</h3>
+            <!--Cabeçalho do artigo-->
+            <header>
+                <h2>Meu Blog - Primeiro Post</h2>
+            </header>
 
-    <!-- Hierarquia de títulos -->
-    <h4>Subseção (H4)</h4>
+            <!--Diferentes formatações de texto-->
+            <p>
+                Este é um parágrafo com <strong>negrito</strong>,
+                <em>itálico</em>,
+                <span style="text-decoration: underline">sublinhado</span>,
+                <span style="text-decoration: line-through;">riscado</span>
+                ,além de exemplos de
+                <sub>subscrito</sub>
+                e
+                <sup>sobrescrito</sup>
+            </p>
 
-    <h5>Detalhe (H5)</h5>
 
-    <h6>Nota (H6)</h6>
 
-    <!-- Links -->
-    <p class="links">
-        <a href="#">Posts</a> |
-        <a href="#">Lateral</a> |
-        <a href="#">Rodapé</a>
-    </p>
+            <!--Texto estilizado usando CSS inline-->
+            <p>
 
-    <!-- Primeiro post -->
-    <h2 class="titulo-post">Meu Blog – Primeiro Post</h2>
+                Exemplo de
+                <span style="color: blue;font-size: 20px;">texto estilizado</span>
+                (substituindo a tag &lt;font&gt; obsoleta).
 
-    <!-- Formatações de texto -->
-    <p>
-        Este é um parágrafo com
-        <strong>negrito</strong>,
-        <em>itálico</em>,
-        <u>sublinhado</u>,
-        <s>riscado</s>,
-        além de exemplos de
-        <sub>subscrito</sub>
-        e
-        <sup>sobrescrito</sup>.
-    </p>
 
-    <!-- Texto estilizado -->
-    <p>
-        Exemplo de
-        <span class="texto-estilizado">texto estilizado</span>
-        (substituindo a tag &lt;font&gt; obsoleta).
-    </p>
+            </p>
 
-    <!-- Texto centralizado -->
-    <p class="centralizado">
-        Este texto está centralizado (substituindo &lt;center&gt;).
-    </p>
+            <!--Texto centralizado usando uma classe CSS-->
+            <div class="center">
 
-    <!-- Texto justificado -->
-    <p class="justificado">
-        Parágrafo justificado para demonstrar alinhamento.<br>
-        Esta é a linha seguinte após o &lt;br/&gt;.
-    </p>
+                Este texto está centralizado (substituindo a tag &lt;center&gt;).
 
-    <!-- Conteúdo relacionado -->
-    <h3 class="relacionado">Conteúdo Relacionado</h3>
+            </div>
 
-    <p>
-        Links, anúncios, ou notas que não fazem parte do fluxo principal do artigo.
-    </p>
+            <!--Parágrafo justificado com quebra de linha-->
+            <p style="text-align: justify;">
 
-    <!-- Rodapé -->
-    <footer>
-        <div>© 2025 – Exemplo didático de HTML da Aula 03</div>
+                Parágrafo justificado para demonstrar alinhamento.<br>
+                Esta é a linha seguinte após &lt;br&gt;.
+
+            </p>
+
+
+        </article>
+
+    </section>
+
+    <!--Conteúdo complementar-->
+    <aside id="lateral">
+
+        <h3>
+            Conteúdo Relacionado
+        </h3>
+
+        <p>
+            Links, anúncios ou notas relacionadas ao conteúdo principal.
+        </p>
+
+    </aside>
+
+    <!--Rodapé da página-->
+    <footer id="rodapé">
+        <p class="center">
+            &copy; 2025 - Exemplo didático de HTML da Aula 03
+        </p>
+
     </footer>
 
 </body>
